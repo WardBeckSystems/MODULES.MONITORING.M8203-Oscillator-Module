@@ -7,55 +7,46 @@
  "verified": null,
  "derived": true,
  "variant_of": null,
- "pins": [
-  {
-   "pin": "13",
-   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/MONITORING/M8203/MANUALS/2015 - M8203 - Manual (2).docx",
-   "page": 1
-  },
-  {
-   "pin": "15",
-   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/MONITORING/M8203/MANUALS/2015 - M8203 - Manual (2).docx",
-   "page": 1
-  },
-  {
-   "pin": "P",
-   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/MONITORING/M8203/MANUALS/2015 - M8203 - Manual (2).docx",
-   "page": 1
-  },
-  {
-   "pin": "S",
-   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
-   "kind": "power",
-   "pair": null,
-   "polarity": null,
-   "confidence": "medium",
-   "read_from": "prose",
-   "file": "Modules/MONITORING/M8203/MANUALS/2015 - M8203 - Manual (2).docx",
-   "page": 1
-  }
- ],
  "straps": [],
  "power": [],
  "sources": [
   "Modules/MONITORING/M8203/MANUALS/2015 - M8203 - Manual (2).docx"
- ]
+ ],
+ "pins": [
+  {
+   "connector": "",
+   "pin": "13",
+   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "15",
+   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "P",
+   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  },
+  {
+   "connector": "",
+   "pin": "S",
+   "signal": "± 20 VOLT DC SUPPLY BUS VOLTAGES",
+   "kind": "power",
+   "port": null,
+   "polarity": null
+  }
+ ],
+ "built_from": {
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M8203.pins.json"
+ }
 }
