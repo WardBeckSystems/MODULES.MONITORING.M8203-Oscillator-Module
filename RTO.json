@@ -47,6 +47,6 @@
   }
  ],
  "built_from": {
-  "synthesized": "tools/symbol_synth.py in WBSps.ca from Engineering/IO/M8203.pins.json"
+  "synthesized": "tools/symbol_synth.py in WBSps.ca from WBSps.ca/Github.WardBeckSystems/MODULES/MONITORING/MODULES.MONITORING.M8203-Oscillator-Module/PINOUTS/M8203.pins.json"
  }
 }
