@@ -13,6 +13,8 @@ Ward-Beck Systems M8203, 1995|28. Wiki page: [M8203 on WBSps.ca](https://wardbec
 
 <!-- module data: tools/module_specs.py, tools/forum_quotes.py -->
 
+**Rumblings from the factory:** [1 answer](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Circuit description
 
 From [2015 - M8203 - Manual.docx](MANUALS/2015%20-%20M8203%20-%20Manual.docx) page 1 (read by OCR; check against the pages). As data: [`CircuitDescription.json`](CircuitDescription.json).
